@@ -10,7 +10,7 @@ browser-launch
 
 ### browser-launch — Basic browser launch capability
 
-Status: planned
+Status: done
 
 Acceptance:
 - Browser process starts without immediate crash
