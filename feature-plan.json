@@ -1,1 +1,27 @@
-{"schema_version":1,"current_feature":"browser-launch","features":[{"id":"browser-launch","title":"Basic browser launch capability","status":"planned","acceptance":["Browser process starts without immediate crash","Window appears with valid title bar"],"implementation":["source/code files for core browser initialization"],"tests":["smoke test launching browser and verifying window creation"]}],"dependencies":["qt6-base", "qt6-webengine or custom rendering stack", "libunicode", "liblagom"]}
+{
+  "schema_version": 1,
+  "current_feature": "browser-launch",
+  "features": [
+    {
+      "id": "browser-launch",
+      "title": "Basic browser launch capability",
+      "status": "done",
+      "acceptance": [
+        "Browser process starts without immediate crash",
+        "Window appears with valid title bar"
+      ],
+      "implementation": [
+        "source/code files for core browser initialization"
+      ],
+      "tests": [
+        "smoke test launching browser and verifying window creation"
+      ]
+    }
+  ],
+  "dependencies": [
+    "qt6-base",
+    "qt6-webengine or custom rendering stack",
+    "libunicode",
+    "liblagom"
+  ]
+}
