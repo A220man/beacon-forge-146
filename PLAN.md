@@ -15,6 +15,7 @@ Status: done
 Acceptance:
 - Browser process starts without immediate crash
 - Window appears with valid title bar
+- Status bar initialized with Ready message
 
 Implementation: `source/code files for core browser initialization`
 

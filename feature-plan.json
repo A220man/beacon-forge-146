@@ -8,7 +8,8 @@
       "status": "done",
       "acceptance": [
         "Browser process starts without immediate crash",
-        "Window appears with valid title bar"
+        "Window appears with valid title bar",
+        "Status bar initialized with Ready message"
       ],
       "implementation": [
         "source/code files for core browser initialization"
