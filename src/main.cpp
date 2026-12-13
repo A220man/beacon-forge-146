@@ -5,6 +5,7 @@
 #include <QVBoxLayout>
 #include <QLabel>
 #include <QPushButton>
+#include <QStatusBar>
 
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
@@ -27,6 +28,10 @@ int main(int argc, char *argv[]) {
     layout->addWidget(quitBtn);
 
     window.setCentralWidget(central);
+
+    // Add status bar showing browser state
+    window.statusBar()->showMessage("Ready");
+
     window.show();
 
     return app.exec();
