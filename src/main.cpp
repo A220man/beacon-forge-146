@@ -30,7 +30,7 @@ int main(int argc, char *argv[]) {
     window.setCentralWidget(central);
 
     // Add status bar showing browser state
-    window.statusBar()->showMessage("Ready");
+    window.statusBar()->showMessage("beacon-forge-146 - Ready");
 
     window.show();
 
