@@ -6,6 +6,8 @@
 #include <QLabel>
 #include <QPushButton>
 #include <QStatusBar>
+#include <QMessageBox>
+#include <QAction>
 
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
@@ -31,6 +33,17 @@ int main(int argc, char *argv[]) {
 
     // Add status bar showing browser state
     window.statusBar()->showMessage("beacon-forge-146 - Ready");
+
+    // About feature
+    QAction *aboutAct = new QAction("About beacon-forge-146", &window);
+    QObject::connect(aboutAct, &QAction::triggered, [&]() {
+        QMessageBox::about(&window, "About beacon-forge-146",
+            "<h3>beacon-forge-146</h3>"
+            "<p>An independent web browser.</p>"
+            "<p>Version 1.3.0</p>"
+            "<p>Copyright 2027 Ryan Vo</p>");
+    });
+    window.menuBar()->addAction(aboutAct);
 
     window.show();
 
